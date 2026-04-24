@@ -5,64 +5,61 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Higiene Industrial Plus EIRP</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
+  <main>
   <!--Inicio Header-->
-  <nav>
-    <a href="#">
-      <img src="" alt="Logo EIRP+" />
+    <header class="navbar"
+      <div class="logo">
+      <a href="inicio">
+        <img src="img/logo.png" alt="Logo EIRP+" />
     </a>
-
-    <ul>
-      <li><a href="#">Inicio</a></li>
-      <li><a href="#">Nosotros</a></li>
-      <li><a href="#">Servicios</a></li>
-      <li><a href="#">Cobertura</a></li>
-      <li><a href="#">Contacto</a></li>
-    </ul>
-
-    <a href="#">Solicitar cotización</a>
+    </div>
+    <nav>
+        <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#cobertura">Cobertura</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
   </nav>
+  <a href="#contacto">Solicitar cotización</a>
+</header>
 
-  <p>Operación industrial continua</p>
-
+<section id="inicio" class="bienvenida">
+  <div class="bienvenida-content">
+  <span class="subtitle">Operación industrial continua </span>
   <h1>Higiene Industrial Plus EIRP</h1>
+  <p>Soluciones limpias para obras seguras</p>
+  <p class= "description">Limpieza, seguridad y energía para minería e industria, con respuesta operativa 24/7 en el Norte Grande. </p>
 
-  <h2>Soluciones limpias para obras seguras</h2>
 
-  <p>
-    Limpieza, seguridad y energía para minería e industria, con respuesta
-    operativa 24/7 en el Norte Grande.
-  </p>
-
-  <a href="#">Solicitar cotización</a>
-  <a href="#">Ver servicios</a>
-  <!--Fin Header-->
+  <div class="bienvenida-buttons">
+    <a href="#" class="btn-principal">Solicitar cotización</a>
+    <a href="#" class="btn-secundario">Ver servicios</a>
+    <!--Fin Header-->
+  </div>
+</section>
 
   <!--Inicio nosotros-->
-  <p>Nosotros</p>
+  <section id= "Nosotros" class="nosotros-section">
+    <div class="nosotros-container">
+      <div class="nosotros-izq">
+        <span class="TITULO">NOSOTROS</span>
+    <h2>¿Quiénes somos?</h2>
+    <p class="descripcion">Somos una empresa orientada a entregar soluciones integrales de higiene industrial, mantenimiento y obras civiles para sectores productivos de alta exigencia. </p>
+    <p> Nuestro objetivo es apoyar la continuidad operativa de cada cliente mediante un servicio seguro, eficiente y responsable con el entorno.</p>
 
-  <h2>¿Quiénes somos?</h2>
-
-  <p>
-    Somos una empresa orientada a entregar soluciones integrales de
-    higiene industrial, mantenimiento y obras civiles para sectores
-    productivos de alta exigencia.
-  </p>
-
-  <p>
-    Nuestro objetivo es apoyar la continuidad operativa de cada cliente
-    mediante un servicio seguro, eficiente y responsable con el entorno.
-  </p>
-
-  <img src="" alt="Trabajador de higiene industrial" />
-
+    <img src="img/about.png" alt="Trabajador de higiene industrial" class="equipo-eirp" />
+  </div>
+</section>
   <!--Fin nosotros-->
 
   <!--Inicio valores-->
   <p>Valor diferencial</p>
-
+<section id="por-que-elegir" class="por-que-elegir">
   <h2>¿Por qué elegir EIRP+?</h2>
 
   <span>01</span>
@@ -221,7 +218,7 @@
     <button type="submit">Enviar solicitud</button>
   </form>
   <!--Fin contacto-->
-
+  </main>
   <!--Inicio footer-->
   <h2>EIRP+</h2>
   <p>Soluciones limpias para obras seguras.</p>

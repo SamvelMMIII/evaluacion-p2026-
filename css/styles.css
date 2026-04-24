@@ -1,3 +1,91 @@
+html {
+  font-size: 62.5;
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* HEADER */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.1rem 0.1rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+}
+
+.logo a {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.logo a:hover {
+  transform: scale(1.05) 
+
+}
+
+.navbar ul { display: flex; list-style: none; gap: 3rem; font-weight: bold; }
+.navbar a { text-decoration: none; color: rgb(27, 5, 148); transition: color 0.3s ease; }
+.navbar a:hover { color: orange; }
+
+a.btn-principal {
+  display: inline-block;
+  background-color: orange;
+  color: black;
+  padding: 1.2rem 2.5rem;
+  border-radius: 2.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+a.btn-principal:hover {
+  background-color: orange;
+  color: black;
+  cursor: pointer;
+}
+
+.btn-secundario {
+  display: inline-block;
+  background-color: rgb(226, 226, 226);
+  border: 1px solid rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  padding: 1.2rem 2.5rem;
+  border-radius: 2.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-secundario:hover {
+  background-color: white;
+  border-color: white;
+  cursor: pointer;
+}
+
+.bienvenida {
+  color: white;
+  height: 80rem;
+  display: flex;
+  align-items: center;
+  padding: 0 8rem;
+  background: url(../img/banner.png);
+  background-size: cover;
+  background-position: center;
+}
+
+/* QUIENES SOMOS */
+.nosotros-section {
+  padding: 8rem 8rem;
+  margin-left: auto;
+  display: flex;
+}
+
+.equipo-eirp { border-radius: 1.5rem; margin-top: 2rem; display: flex;}
+
